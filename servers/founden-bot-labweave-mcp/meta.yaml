@@ -1,0 +1,56 @@
+"@context": https://schema.org
+"@type": SoftwareApplication
+"@id": https://github.com/founden-bot/labweave-mcp
+
+additionalType:
+  - https://schema.org/SoftwareSourceCode
+
+identifier: founden-bot/labweave-mcp
+
+name: Labweave Wet-Lab Validation & Pricing MCP
+
+description: >
+  Keyless read-only Streamable HTTP MCP server for AI-accelerated research that connects biomedical AI agents
+  to 53,000+ academic research labs, 226 US and European commercial CROs, and published university core facility
+  rate cards across 44 outsourced experiment types (RNA-seq, single-cell RNA-seq, proteomics, CRISPR, antibody
+  expression, SPR/BLI, X-ray crystallography, spatial transcriptomics). Five tools search commercial CROs by
+  capability and turnaround, compare published lab prices, find academic collaborators, list published
+  computational findings awaiting experimental validation, and prepare prefilled quote requests.
+
+codeRepository: https://github.com/founden-bot/labweave-mcp
+
+url: https://labweave.co/api/mcp
+
+softwareHelp:
+  "@type": CreativeWork
+  url: https://labweave.co/assistants
+  name: Labweave MCP & AI Assistant Documentation
+
+maintainer:
+  - "@type": Organization
+    name: Labweave (O-mega Enterprise, Inc.)
+    identifier: founden-bot
+    url: https://labweave.co
+
+license: https://spdx.org/licenses/MIT.html
+
+applicationCategory: ReferenceApplication
+
+keywords:
+  - wet-lab validation
+  - core facilities
+  - contract research organizations
+  - lab pricing
+  - computational biology
+  - AI-accelerated research
+  - bioinformatics
+  - experimental validation
+
+datePublished: "2026-12-26"
+
+operatingSystem:
+  - Cross-platform
+
+programmingLanguage:
+  - JavaScript
+  - Python
